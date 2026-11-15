@@ -1,6 +1,6 @@
 cask "unflick" do
-  version "0.15.0"
-  sha256 "c82ddfc9a35e6c1074de79dbd30a02f0040bbf8b81b2d485dc9ec1b6d4f28c4d"
+  version "1.0.1"
+  sha256 "a6b69c86d4b7a79e8e90464f5124449825a6c8c8b9abda4d6b9e2055ad9b867f"
 
   url "https://github.com/zhitongblog/unflick/releases/download/v#{version}/unflick_#{version}_universal.dmg"
   name "unflick"
