@@ -26,3 +26,11 @@ On-device two-way meeting interpreter for macOS 26 — [hushpiece.tobefree.app](
 brew install --cask zhitongblog/tap/hushpiece
 ```
 
+
+## SoloPDF
+
+Free, ad-free, local-first PDF reader & offline toolkit where highlights become Markdown notes — [solopdf.doaipm.com](https://solopdf.doaipm.com) · [source](https://github.com/zhitongblog/solopdf).
+
+```bash
+brew install --cask zhitongblog/tap/solopdf
+```
