@@ -1,22 +1,22 @@
 class Ziplark < Formula
   desc "Free, fast, cross-platform archive tool and MCP server (CLI + MCP)"
   homepage "https://ziplark.com"
-  version "0.6.0"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/zhitongblog/ziplark/releases/download/v#{version}/ziplark-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "da7741ca0aa4cc8545159a598264690666a237af02e06dcb051ccd4f7470a523"
+      sha256 "2ec5a844d15059d8513d2f97b03c9f5bb55ace5799c0eceac99a3322d23cc3da"
     else
       url "https://github.com/zhitongblog/ziplark/releases/download/v#{version}/ziplark-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "b8ca3c0c9837b8b26a1e5c3fbefb5c7a9db13c435e8c88be8f42919df790a99d"
+      sha256 "a621907eb66f6c773985c446832ad2f9240468a1d2575f4cdb2ed2727f47dc7d"
     end
   end
 
   on_linux do
     url "https://github.com/zhitongblog/ziplark/releases/download/v#{version}/ziplark-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "d191dd9cad55ee8784dda814d1a1e2418530ae024b8efbc1ba530f388fb620e7"
+    sha256 "a770349d6310b52b3807006b4143bb93c3048ca2177fa18c82be4862e67b51b0"
   end
 
   def install
