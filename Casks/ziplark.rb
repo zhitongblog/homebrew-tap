@@ -1,6 +1,6 @@
 cask "ziplark" do
-  version "0.6.0"
-  sha256 "b54ef83d43ad0aabd13fbad65a51991c61d2749e9cc46c824b465675698dc4c6"
+  version "0.7.0"
+  sha256 "b336d571a5bb29168ea25728ac31d3927e2d7637773818f27599160ceb8ddd40"
 
   url "https://github.com/zhitongblog/ziplark/releases/download/v#{version}/Ziplark-v#{version}-macos-universal.dmg"
   name "Ziplark"
