@@ -1,6 +1,6 @@
 cask "unterm" do
-  version "0.76.1"
-  sha256 "8547602bc4cdfa22ebb9e65d94bb1dda65eb0efa8688b034b76785649c90ed62"
+  version "0.76.2"
+  sha256 "066a95cdf0f0781f8b8f5c67432c056f7b32d0edf83ea2b3ce6d80daa139e5bd"
 
   url "https://github.com/zhitongblog/unterm/releases/download/v#{version}/Unterm-macos-v#{version}.dmg"
   name "Unterm"
@@ -12,9 +12,8 @@ cask "unterm" do
     strategy :github_latest
   end
 
-  # Unterm installs its own updates (unterm-cli update, the command palette,
-  # Web Settings), so `brew upgrade` leaves it alone unless asked --greedy.
-  auto_updates true
+  # Leave `auto_updates` unset so `brew upgrade --cask unterm` upgrades Unterm
+  # cleanly without requiring `--greedy`.
   # The binaries are universal (x86_64 + arm64) and the app needs macOS 11
   # (arm64 slices and the Finder extension are built for 11.0), which is below
   # what Homebrew itself supports, so the bare form is the whole requirement.
